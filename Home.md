@@ -20,6 +20,8 @@ Welcome to the WIZ5XXSR-RP-C wiki!
 
 *  Build Release
 
+Visual Studio Code / Windows11 / GNU Arm Embedded Toolchain / 10 2021.10 / GCC 10.3.1
+
 ### Boot
 
 ![001-20220719-172946](https://user-images.githubusercontent.com/44388468/179704877-6d0d042b-8372-4231-9d10-0023971a2655.png)
